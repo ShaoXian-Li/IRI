@@ -1,3 +1,5 @@
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 # IRI — 基于图神经网络的脑动力学建模
 
 把大脑看成一张图：360 个 Glasser 脑区为节点，DTI 结构连接为边。用一个消息传递网络
